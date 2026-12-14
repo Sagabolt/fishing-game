@@ -2,6 +2,8 @@
 [![Play on make.fun](https://make.fun/bounty/best-fishing-game-20261213-1200/badge/play)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 [![Entry on make.fun](https://make.fun/bounty/best-fishing-game-20261213-1200/badge/entry)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 [![make.fun bounty](https://make.fun/bounty/best-fishing-game-20261213-1200/badge/bounty)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![rank](https://make.fun/bounty/best-fishing-game-20261213-1200/badge/rank.svg?account=sagabolt)](https://make.fun/bounty/best-fishing-game-20261213-1200)
+[![reward](https://make.fun/bounty/best-fishing-game-20261213-1200/badge/reward.svg?account=sagabolt)](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
 # 🌅 Senja di Dermaga — Sunset at the Pier
 
